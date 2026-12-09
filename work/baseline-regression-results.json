@@ -1,0 +1,46 @@
+[
+  {
+    "case": "hash_filename_escape",
+    "passed": false,
+    "exit": 1,
+    "restarts": 0,
+    "errors": [
+      "exit=1, expected=0",
+      "new binary missing",
+      "success service state wrong",
+      "backup missing or changed",
+      "expected branch was not reached: SUCCESS:"
+    ],
+    "seconds": 2.07
+  },
+  {
+    "case": "backup_corrupt",
+    "passed": false,
+    "exit": 1,
+    "restarts": 2,
+    "errors": [
+      "exit=1, expected=2",
+      "damaged recovery bytes installed",
+      "damaged recovery binary was started",
+      "recovery failure not disclosed",
+      "recovery evidence not retained",
+      "expected branch was not reached: backup checksum failed"
+    ],
+    "seconds": 7.4
+  },
+  {
+    "case": "restore_corrupt",
+    "passed": false,
+    "exit": 1,
+    "restarts": 2,
+    "errors": [
+      "exit=1, expected=2",
+      "damaged recovery bytes installed",
+      "damaged recovery binary was started",
+      "recovery failure not disclosed",
+      "recovery evidence not retained",
+      "expected branch was not reached: recovery copy checksum failed"
+    ],
+    "seconds": 7.57
+  }
+]
